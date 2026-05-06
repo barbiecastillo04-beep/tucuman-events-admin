@@ -1,0 +1,32 @@
+[
+  {
+    "raw_name": "Bar Irlanda Tucumán",
+    "raw_address": "catamarca 380",
+    "source_url": "https://example.com/bar-irlanda"
+  },
+  {
+    "raw_name": "Pollos hnos",
+    "raw_address": "San juan y Muñecas",
+    "source_url": "https://example.com/pollos"
+  },
+  {
+    "raw_name": "Recital rock la renga",
+    "raw_address": "club central cordoba",
+    "source_url": "https://example.com/eventos/larenga"
+  },
+  {
+    "raw_name": "irlanda bar (sucursal)",
+    "raw_address": "catamarca 380 tucuman",
+    "source_url": "https://example.com/irlanda-bar-2"
+  },
+  {
+    "raw_name": "Café 25",
+    "raw_address": "25 de mayo 250",
+    "source_url": "https://example.com/cafe-25"
+  },
+  {
+    "raw_name": "Boliche REC",
+    "raw_address": "san martin 1200",
+    "source_url": "https://example.com/rec"
+  }
+]
